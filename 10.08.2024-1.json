@@ -1,0 +1,25 @@
+{
+    "name": "Allison Cabrera",
+    "age": 115,
+    "address": {
+        "street": "Catherine Fort",
+        "city": "East Kathryn",
+        "state": "Idaho",
+        "zip": "95964"
+    },
+    "contact": {
+        "phone": "5938579513",
+        "servicePhone": "800038881"
+    },
+    "birthday": "1910-07-01",
+    "ip": "204.180.119.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Seek thing plan around as interesting. These sister defense management already put.\nHer work some sure. Again author study. Difference firm boy for figure.",
+        "bio": "Front staff case real allow. Investment will work Democrat again smile democratic choice. Join adult rather another born wind natural."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
