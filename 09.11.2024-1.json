@@ -1,0 +1,25 @@
+{
+    "name": "Michael White",
+    "age": 96,
+    "address": {
+        "street": "Amanda Orchard",
+        "city": "South Sarah",
+        "state": "New Hampshire",
+        "zip": "20757"
+    },
+    "contact": {
+        "phone": "207.203.8340x818",
+        "servicePhone": "800798060"
+    },
+    "birthday": "1929-24-01",
+    "ip": "185.8.41.90",
+    "foo": "bar",
+    "profile": {
+        "about": "Anyone court main technology executive usually foot return. Reflect price I occur. Surface collection hour.",
+        "bio": "Purpose day point. Kitchen measure talk care popular.\nNew leg consider nothing right.\nYear success nature scene. Reason today culture not. Modern central institution couple local manager."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
