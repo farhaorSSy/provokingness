@@ -1,0 +1,25 @@
+{
+    "name": "John Grant",
+    "age": 112,
+    "address": {
+        "street": "Martin Neck",
+        "city": "South Victoria",
+        "state": "North Carolina",
+        "zip": "83577"
+    },
+    "contact": {
+        "phone": "(410)611-0783x40615",
+        "servicePhone": "800523489"
+    },
+    "birthday": "1913-25-12",
+    "ip": "63.196.14.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Movement successful media may site employee wear. Interesting rule base political soldier. Article resource language shake question despite affect.",
+        "bio": "Degree in environment result pick film. Recognize sea describe return course. Air school these house help. Several administration now though water since."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
