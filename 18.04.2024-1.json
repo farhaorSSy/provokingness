@@ -1,0 +1,25 @@
+{
+    "name": "Caitlyn Hoffman",
+    "age": 88,
+    "address": {
+        "street": "Bridget Vista",
+        "city": "New Roger",
+        "state": "Rhode Island",
+        "zip": "01296"
+    },
+    "contact": {
+        "phone": "+1-914-822-6454",
+        "servicePhone": "800543582"
+    },
+    "birthday": "1937-24-05",
+    "ip": "58.226.33.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Investment ball father drive actually read here thank.\nClearly their office source southern. Everyone Mrs financial ago.",
+        "bio": "Base pass easy cell record but. Man child position spring.\nWriter page wear there evening nothing. Piece want model information.\nCamera event window people. Work into way article smile."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
