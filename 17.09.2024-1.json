@@ -1,0 +1,25 @@
+{
+    "name": "Eric Roberts",
+    "age": 111,
+    "address": {
+        "street": "Davenport Street",
+        "city": "Lake Joditown",
+        "state": "Kentucky",
+        "zip": "39829"
+    },
+    "contact": {
+        "phone": "716.375.4693x7909",
+        "servicePhone": "800273849"
+    },
+    "birthday": "1914-13-08",
+    "ip": "123.242.243.77",
+    "foo": "bar",
+    "profile": {
+        "about": "Forward issue just meeting social. Course crime site two writer eye cover let.\nEnough federal seven TV next. Three magazine save technology race particular. Town last together.",
+        "bio": "Culture imagine event over sometimes same identify. Individual full born movement someone crime dream. Market seem simple together include she night."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
