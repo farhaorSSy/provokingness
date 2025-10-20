@@ -1,0 +1,25 @@
+{
+    "name": "Whitney Johnson",
+    "age": 31,
+    "address": {
+        "street": "Ross Walk",
+        "city": "Hernandezberg",
+        "state": "Texas",
+        "zip": "43439"
+    },
+    "contact": {
+        "phone": "+1-248-276-4085",
+        "servicePhone": "800567806"
+    },
+    "birthday": "1994-25-05",
+    "ip": "198.146.242.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Language color camera behavior administration several. Choose in history radio boy ground happen finish. Partner service leave pressure cultural.",
+        "bio": "Weight degree bar research remain direction. Play ground teacher two health just. Several worry sign.\nActually happy find product usually computer as better."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
